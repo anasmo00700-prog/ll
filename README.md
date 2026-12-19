@@ -5,9 +5,8 @@
 
 ## النشر على GitHub Pages
 
-1. **اسم المستودع:** الرابط المكتوب داخل الموقع هو `https://anasmo00700-prog.github.io/misbaha/`، فسمِّ المستودع `misbaha`
-   (Settings ← General ← Repository name).
-   إذا أبقيت اسمًا آخر، فغيّر `misbaha` في `index.html` في هذه المواضع: `SHARE_URL` و `og:url` و `og:image` و `twitter:image` و `canonical`.
+1. **الرابط:** رابط الموقع هو `https://anasmo00700-prog.github.io/ll/`، لأن اسم المستودع `ll`.
+   إذا غيّرت اسم المستودع لاحقًا، فغيّر `ll` في رابط الموقع داخل `index.html` في هذه المواضع: `SHARE_URL` و `og:url` و `og:image` و `twitter:image` و `canonical`.
 2. **ظهور المستودع:** GitHub Pages للمستودعات الخاصة يحتاج اشتراكًا مدفوعًا (Pro أو Team). في الخطة المجانية اجعل المستودع عامًا
    (Settings ← General ← Danger Zone ← Change visibility).
 3. Settings ← Pages ← Build and deployment ← Source: **Deploy from a branch**، ثم Branch: `main` والمجلد `/ (root)`، ثم Save.
